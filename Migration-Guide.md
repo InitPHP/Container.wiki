@@ -12,7 +12,7 @@ the rest of the wiki documents the current behaviour.
 
 | Area | Early snapshot | Now |
 | --- | --- | --- |
-| Minimum PHP | 7.4 | **8.1** |
+| Minimum PHP | 7.4 | **8.1** in 1.x; **8.2** from 2.0.0 |
 | `set()` return | returned the resolved value | returns **`void`** |
 | `set()` timing | resolved the class **eagerly** | stores a definition, resolved **lazily** |
 | `get()` on unknown id | returned the id string | throws **`NotFoundException`** |
@@ -24,10 +24,12 @@ the rest of the wiki documents the current behaviour.
 
 ## Behavioural changes
 
-### PHP 8.1 is now required
+### A modern PHP is now required
 
-The library uses `mixed` types and modern reflection handling. Update your
-platform (and your own `composer.json` constraint) to PHP `^8.1`.
+The library uses `mixed` types and modern reflection handling. The first tagged
+release (1.0.0) required PHP `^8.1`; version 2.0.0 raises the
+minimum to `^8.2`. Update your platform (and your own `composer.json`
+constraint) accordingly.
 
 ### `set()` returns `void` and is lazy
 
@@ -134,7 +136,7 @@ a clear message.
 
 ## Quick audit checklist
 
-- [ ] Bump your platform constraint to PHP `^8.1`.
+- [ ] Bump your platform constraint to PHP `^8.2`.
 - [ ] Replace any use of `set()`'s return value with a following `get()`.
 - [ ] Wrap optional lookups in `has()` so they don't hit `NotFoundException`.
 - [ ] Re-check anywhere you passed a closure to `set()` — it now runs as a factory.

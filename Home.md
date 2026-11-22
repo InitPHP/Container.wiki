@@ -73,7 +73,7 @@ See [Limitations](Limitations) for the rationale behind the unsupported rows.
 ## Package metadata
 
 - **License**: MIT
-- **Minimum PHP**: 8.1 (also tested on 8.2, 8.3, 8.4)
+- **Minimum PHP**: 8.2 (tested on 8.2 – 8.5)
 - **Runtime dependencies**: [`psr/container`](https://packagist.org/packages/psr/container) `^2.0`
 - **Provides**: `psr/container-implementation` `2.0`
 - **Packagist**: [`initphp/container`](https://packagist.org/packages/initphp/container)

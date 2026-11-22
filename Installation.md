@@ -4,7 +4,7 @@
 
 | | |
 | --- | --- |
-| PHP | `^8.1` (tested up to 8.4) |
+| PHP | `^8.2` (tested on 8.2 – 8.5) |
 | Extensions | None |
 | Runtime dependencies | [`psr/container`](https://packagist.org/packages/psr/container) `^2.0` |
 
@@ -56,13 +56,13 @@ If the autoloader cannot locate the class, double-check that you ran
 
 Every push and pull request runs the test matrix against:
 
-- PHP 8.1
 - PHP 8.2
 - PHP 8.3
 - PHP 8.4
+- PHP 8.5
 
 …each with both the lowest and highest allowed dependency versions. A separate
-job runs PHPStan (max level) and PHP-CS-Fixer (PSR-12). If you discover a
+job runs PHPStan (`max` level) and PHP-CS-Fixer (PER-CS). If you discover a
 regression on a supported version, please
 [file an issue](https://github.com/InitPHP/Container/issues/new) and include the
 PHP version reported by `php -v`.

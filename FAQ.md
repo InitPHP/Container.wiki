@@ -145,20 +145,19 @@ interface. Register the value, add a default, or bind the interface. See
 
 ### Which PHP versions are supported?
 
-PHP 8.1+, with CI running the suite on 8.1, 8.2, 8.3, and 8.4 against both the
+PHP 8.2+, with CI running the suite on 8.2, 8.3, 8.4, and 8.5 against both the
 lowest and highest dependency versions. See [Installation](Installation).
 
 ### What is the PHPStan level?
 
-`max` — the strictest level. The source is clean at that level with no baseline
-and no ignores.
+`max`, configured in `phpstan.neon`; CI analyses `src`.
 
 ### Where are the tests?
 
 Under `tests/` in the source repo. The suite covers autowiring, value storage,
 closures, interface binding, optional/nullable parameters, union types, abstract
 and private-constructor classes, circular dependencies, and the `has` / `get` /
-`set` contract, at 100% line coverage of the container.
+`set` contract.
 
 ## Versioning
 

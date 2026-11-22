@@ -4,7 +4,7 @@ The full public surface of `InitPHP\Container\Container` and the PSR-11 contract
 it implements. Behavioural deep-dives are linked into the
 [Core Usage](Autowiring) pages.
 
-> Signatures are shown in their PHP 8.1 form. The container requires PHP 8.1+.
+> The container requires PHP 8.2+.
 
 ---
 
@@ -163,7 +163,7 @@ All exceptions live in `InitPHP\Container\Exception`.
 | --- | --- | --- |
 | `ContainerException` | implements `ContainerExceptionInterface` | Base class for all of the below. |
 | `NotFoundException` | extends `ContainerException`, implements `NotFoundExceptionInterface` | `get()` cannot find the identifier. |
-| `DependencyIsNotInstantiableException` | extends `ContainerException` | Target is an interface/abstract class or has a non-public constructor. |
+| `DependencyIsNotInstantiableException` | extends `ContainerException` | Target is an abstract class or has a non-public constructor. |
 | `DependencyHasNoDefaultValueException` | extends `ContainerException` | A required parameter cannot be resolved. |
 | `CircularDependencyException` | extends `ContainerException` | The dependency graph contains a cycle. |
 
